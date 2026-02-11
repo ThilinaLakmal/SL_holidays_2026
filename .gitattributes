@@ -1,0 +1,3 @@
+*.db linguist-detectable=false
+*.xlsx linguist-detectable=false
+*.html linguist-detectable=false

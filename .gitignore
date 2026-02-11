@@ -1,0 +1,7 @@
+# Ignore the virtual environment
+venv/
+__pycache__/
+
+# Ignore the database and excel files (so users generate their own)
+*.db
+*.xlsx
